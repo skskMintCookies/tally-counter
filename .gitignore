@@ -1,0 +1,8 @@
+# Application data
+/data/
+
+# Project distribution archives
+/TallyCounter_*.zip
+
+# Project archive directory
+/archive/
