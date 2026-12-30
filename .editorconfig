@@ -8,12 +8,16 @@ charset = utf-8
 end_of_line = lf
 # インデントにはタブ文字ではなくスペースを使用する。
 indent_style = space
-# インデント1段につき半角スペース4文字を使用する。
-indent_size = 4
+# インデント1段につき半角スペース2文字を使用する。
+indent_size = 2
 # 空ファイルを除き、保存時にファイル末尾を改行で終える。
 insert_final_newline = true
 # 保存時に各行末の空白文字を削除する。
 trim_trailing_whitespace = true
+
+[*.ahk]
+# インデント1段につき半角スペース4文字を使用する。
+indent_size = 4
 
 [*.{kt,kts}]
 # インデント1段につき半角スペース4文字を使用する。
